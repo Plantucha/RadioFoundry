@@ -1,0 +1,121 @@
+{
+  "pr": 2062,
+  "base_sha": "ba948d3dbdb913c2df8ea6aee1910611db89c24a",
+  "head_sha": "f28aa72d1fc6b8d67c23cddbf637683e21093970",
+  "generated": "2026-12-20T23:15:26Z",
+  "counts": {
+    "changed": 0,
+    "added": 7,
+    "removed": 0,
+    "unchanged": 1278
+  },
+  "images": [
+    {
+      "geometry": "128x64",
+      "color": "mono",
+      "image": "compare/128x64-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "160x128",
+      "color": "color",
+      "image": "compare/160x128-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "160x120i5",
+      "color": "color",
+      "image": "compare/160x120i5-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "220x176",
+      "color": "color",
+      "image": "compare/220x176-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "240x320",
+      "color": "color",
+      "image": "compare/240x320-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "240x320i10x5",
+      "color": "color",
+      "image": "compare/240x320i10x5-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    },
+    {
+      "geometry": "320x240",
+      "color": "color",
+      "image": "compare/320x240-1.png",
+      "rows": 1,
+      "screens": [
+        "home_charging"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "geometry": "128x64",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/128x64-1.png"
+    },
+    {
+      "geometry": "160x128",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/160x128-1.png"
+    },
+    {
+      "geometry": "160x120i5",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/160x120i5-1.png"
+    },
+    {
+      "geometry": "220x176",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/220x176-1.png"
+    },
+    {
+      "geometry": "240x320",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/240x320-1.png"
+    },
+    {
+      "geometry": "240x320i10x5",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/240x320i10x5-1.png"
+    },
+    {
+      "geometry": "320x240",
+      "screen": "home_charging",
+      "status": "added",
+      "image": "compare/320x240-1.png"
+    }
+  ]
+}
